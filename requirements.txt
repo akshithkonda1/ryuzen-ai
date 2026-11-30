@@ -10,7 +10,7 @@ python-dotenv>=1.2.4
 
 # Async HTTP
 aiohttp>=3.13.5
-httpx>=0.28.1
+httpx>=0.29.0
 
 # AWS SDK
 boto3>=1.44.8
